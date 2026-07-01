@@ -1,0 +1,21 @@
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.hero-media img {
+  animation: floatUp 3.6s ease-in-out infinite;
+}
+
+.card, .deal-card, .product-card, .gallery-item {
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover, .deal-card:hover, .product-card:hover, .gallery-item:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255,107,44,0.45);
+}

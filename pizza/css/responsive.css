@@ -1,0 +1,23 @@
+@media (max-width: 960px) {
+  .hero, .intro-grid, .about-hero, .contact-grid { grid-template-columns: 1fr; }
+  .menu-grid, .deal-grid, .gallery-grid, .stats-grid, .figure-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 5%;
+    flex-direction: column;
+    background: rgba(6,6,6,0.96);
+    border: 1px solid var(--border);
+    padding: 1rem;
+    border-radius: 16px;
+    display: none;
+  }
+  .nav-links.open { display: flex; }
+  .hero { min-height: auto; padding-top: 2rem; }
+  .hero-actions, .hero-stats, .filter-bar, .menu-grid, .deal-grid, .gallery-grid, .stats-grid, .contact-grid { grid-template-columns: 1fr; }
+  .footer { flex-direction: column; gap: 0.7rem; }
+}

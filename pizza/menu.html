@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzero Menu</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="logo" href="index.html">Pizzero</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="section">
+        <div class="section-heading">
+          <span class="eyebrow">Menu</span>
+          <h1>Discover your next favorite bite.</h1>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="pizza">Pizza</button>
+          <button class="filter-btn" data-filter="burgers">Burgers</button>
+          <button class="filter-btn" data-filter="sides">Sides</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+        <div class="menu-grid">
+          <article class="card product-card" data-category="pizza">
+            <h3>Classic Pepperoni</h3>
+            <p>Rich tomato sauce, mozzarella, and pepperoni strips.</p>
+            <span class="price">PKR 1,099</span>
+          </article>
+          <article class="card product-card" data-category="burgers">
+            <h3>Smash Burger</h3>
+            <p>Double patty, cheddar, pickles, and house sauce.</p>
+            <span class="price">PKR 799</span>
+          </article>
+          <article class="card product-card" data-category="sides">
+            <h3>Loaded Fries</h3>
+            <p>Crisp fries with cheese, jalapeños, and smoky drizzle.</p>
+            <span class="price">PKR 499</span>
+          </article>
+          <article class="card product-card" data-category="drinks">
+            <h3>Fresh Lemonade</h3>
+            <p>Cool, citrusy, and made fresh to order.</p>
+            <span class="price">PKR 199</span>
+          </article>
+          <article class="card product-card" data-category="pizza">
+            <h3>Paneer Tikka Pizza</h3>
+            <p>Spiced paneer, onions, capsicum, and creamy sauce.</p>
+            <span class="price">PKR 1,149</span>
+          </article>
+          <article class="card product-card" data-category="sides">
+            <h3>Garlic Bread</h3>
+            <p>Golden garlic bread served with herbed butter.</p>
+            <span class="price">PKR 299</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Pizzero. Crafted for flavor lovers.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/menu-filter.js"></script>
+  </body>
+</html>

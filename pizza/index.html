@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzero | Live Pizza Experience</title>
+    <meta name="description" content="Pizzero is a premium pizza spot in Rawalpindi serving bold flavors, irresistible deals, and a warm dine-in experience." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+      <p>Preparing your pizza moment...</p>
+    </div>
+
+    <header class="navbar">
+      <a class="logo" href="index.html">Pizzero</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">Live pizza • Freshly baked</span>
+          <h1>Bold flavors. Golden crust. Pure comfort.</h1>
+          <p>From cheesy classics to sizzling signature pies, Pizzero brings a premium pizza experience to Rawalpindi.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="menu.html">Order Now</a>
+            <a class="btn btn-secondary" href="deals.html">View Deals</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>4.9★</strong><span>Rated by guests</span></div>
+            <div><strong>30 min</strong><span>Fast delivery</span></div>
+            <div><strong>7 days</strong><span>Open weekly</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-pizza.svg" alt="Pizzero signature pizza" />
+        </div>
+      </section>
+
+      <section class="section intro-grid">
+        <div class="card text-card">
+          <span class="eyebrow">Why Pizzero</span>
+          <h2>Crafted for every craving.</h2>
+          <p>We combine hand-stretched dough, rich sauces, premium toppings, and a lively atmosphere to create a memorable pizza night.</p>
+        </div>
+        <div class="card features-card">
+          <div class="feature-item">🍕 Freshly baked daily</div>
+          <div class="feature-item">🔥 Signature spice blends</div>
+          <div class="feature-item">🚚 Quick delivery</div>
+          <div class="feature-item">📍 Located on Main Dhamial Road</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <span class="eyebrow">Featured Menu</span>
+          <h2>Popular picks that steal the spotlight.</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="card product-card">
+            <h3>Smoky BBQ Chicken</h3>
+            <p>Loaded with grilled chicken, onions, cheddar, and tangy sauce.</p>
+            <span class="price">PKR 1,199</span>
+          </article>
+          <article class="card product-card">
+            <h3>Cheese Burst</h3>
+            <p>Extra gooey cheese, buttery crust, and a rich center.</p>
+            <span class="price">PKR 999</span>
+          </article>
+          <article class="card product-card">
+            <h3>Peri Peri Fries</h3>
+            <p>Crispy fries tossed in a spicy peri-peri seasoning.</p>
+            <span class="price">PKR 399</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section deals-preview">
+        <div class="section-heading">
+          <span class="eyebrow">Hot Deals</span>
+          <h2>Make every gathering bigger and better.</h2>
+        </div>
+        <div class="deal-grid">
+          <article class="card deal-card">
+            <h3>Solo Treat</h3>
+            <p>Perfect for one with a pizza and drink.</p>
+            <strong>PKR 449</strong>
+          </article>
+          <article class="card deal-card featured">
+            <h3>Family Deal</h3>
+            <p>2 pizzas, fries, and a drink for the whole crew.</p>
+            <strong>PKR 1,499</strong>
+          </article>
+          <article class="card deal-card">
+            <h3>Mega Deal</h3>
+            <p>Big pizza night with burgers, fries, and soft drinks.</p>
+            <strong>PKR 1,999</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading">
+          <span class="eyebrow">Reviews</span>
+          <h2>What guests are saying.</h2>
+        </div>
+        <div class="slider">
+          <div class="slide active">
+            <p>“The crust was perfect and the service felt premium from start to finish.”</p>
+            <strong>— Ayesha, Rawalpindi</strong>
+          </div>
+          <div class="slide">
+            <p>“Best family pizza deal in the city. We ordered twice this month.”</p>
+            <strong>— Hamza, Islamabad</strong>
+          </div>
+          <div class="slide">
+            <p>“The flavor balance is incredible. Every bite is loaded with comfort.”</p>
+            <strong>— Sara, Shadman</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Pizzero. Crafted for flavor lovers.</p>
+      <div>
+        <a href="https://wa.me/923497741419" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="contact.html">Visit Us</a>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+  </body>
+</html>

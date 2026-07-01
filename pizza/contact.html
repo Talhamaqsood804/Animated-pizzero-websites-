@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Pizzero</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="logo" href="index.html">Pizzero</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="section contact-grid">
+        <div class="card contact-card">
+          <span class="eyebrow">Contact</span>
+          <h1>Visit us or order in.</h1>
+          <p><strong>Phone:</strong> +92 349 7741419</p>
+          <p><strong>Location:</strong> Main Dhamial Road, Near Khurram Marquee, Ashraf Colony, Shadman Town, Rawalpindi</p>
+          <p><strong>Hours:</strong> 11:00 AM – 11:00 PM</p>
+          <a class="btn btn-primary" href="https://wa.me/923497741419" target="_blank" rel="noreferrer">WhatsApp Us</a>
+        </div>
+        <div class="card contact-card">
+          <form>
+            <label>
+              Name
+              <input type="text" placeholder="Your name" />
+            </label>
+            <label>
+              Phone
+              <input type="tel" placeholder="Your phone number" />
+            </label>
+            <label>
+              Message
+              <textarea rows="4" placeholder="Tell us what you'd like to order"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Pizzero. Crafted for flavor lovers.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
